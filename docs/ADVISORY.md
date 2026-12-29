@@ -1,20 +1,5 @@
 # Security advisory: active-check transport change bypasses host authentication
 
-## Identification
-
-| Field | Value |
-| --- | --- |
-| Project | Zabbix server |
-| Tested version | `8.2.0alpha1` at `92bf0459aab62b51b964283f7e80a752a1c48398` |
-| Severity | High, as assessed in the supplied finding; no official CVSS score asserted |
-| Weakness | Improper authentication / conditional bypass of host transport and TLS identity checks |
-| Candidate | `active-check-transport-rebinding` |
-| Finding | `csf_8e0fc033b4174997045a5346` |
-| Occurrence | `occ_5cf24b35a7a1c23a34ebfe25` |
-| Original scan | `1f6ec3ae-0ba0-4248-b2ba-3298c279953b` |
-| Validation date | 2026-12-29 UTC |
-| CVE / vendor status | No assigned CVE or vendor response is recorded in this evidence |
-| Fix status | No proposed patch or released fix was validated |
 
 ## Summary and impact
 
