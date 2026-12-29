@@ -1,0 +1,12 @@
+{
+  "original_scan_id": "1f6ec3ae-0ba0-4248-b2ba-3298c279953b",
+  "candidateId": "active-check-transport-rebinding",
+  "findingId": "csf_8e0fc033b4174997045a5346",
+  "occurrenceId": "occ_5cf24b35a7a1c23a34ebfe25",
+  "source_commit": "92bf0459aab62b51b964283f7e80a752a1c48398",
+  "source_archive_sha256": "3e0133acecc2c3777d06a3b1857f8a2c5f515f0f1a718b919decbe863ebf2e86",
+  "base_image": "golang@sha256:6359592445455f2dbe2412bed411336035bc019a50017720d77454ffdd6d0f82",
+  "recording_method": "FFmpeg x11grab during real execution in Xvfb/xterm",
+  "previous_replay_reused": false,
+  "original_validation_archive_sha256": "a9a847062bc44ce417bb5c6de12032b205b5b4b7fe6297ff092f4a7ed75fa52d"
+}

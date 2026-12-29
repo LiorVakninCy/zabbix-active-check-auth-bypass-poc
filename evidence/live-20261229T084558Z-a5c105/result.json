@@ -1,0 +1,18 @@
+{
+  "candidateId": "active-check-transport-rebinding",
+  "disposition": "confirmed",
+  "nonce": "b727e4009034",
+  "commit": "92bf0459aab62b51b964283f7e80a752a1c48398",
+  "finished_utc": "2026-12-29T08:47:29.602+00:00",
+  "real_agent_used": true,
+  "agent_received_secret": true,
+  "unauthenticated_client_received_secret": true,
+  "persisted_registration_changed": true,
+  "host_policy_unchanged": true,
+  "same_transport_rejected": true,
+  "disabled_action_rejected": true,
+  "scope": "Local synthetic fixture; no downstream credential use or RCE tested.",
+  "findingId": "csf_8e0fc033b4174997045a5346",
+  "occurrenceId": "occ_5cf24b35a7a1c23a34ebfe25",
+  "client_mode": "mac"
+}

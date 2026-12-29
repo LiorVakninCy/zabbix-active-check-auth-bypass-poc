@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zabbix — live PoC lab</title>
+<style>
+:root{color-scheme:dark;font:16px/1.6 system-ui;background:#09121e;color:#edf4fc}*{box-sizing:border-box}[hidden]{display:none!important}body{max-width:1420px;margin:auto;padding:28px}h1{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:10px 0}h2{font-size:21px}.muted{color:#adc0d3}.tag{color:#83d9ff;font-size:12px;font-weight:700;letter-spacing:.1em}.bar{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:20px}.pill{background:#163145;color:#83d9ff;border-radius:999px;padding:7px 14px;white-space:nowrap}a{color:#83d9ff}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#111f2f;border:1px solid #294057;border-radius:10px;padding:15px 19px;font-size:15px}.screen{position:relative;aspect-ratio:16/9;background:#050b13;border:1px solid #294057;border-radius:12px;overflow:hidden}.screen img{display:block;width:100%;height:100%;object-fit:contain}.placeholder{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px}.placeholder h2{font-size:clamp(20px,3vw,30px);margin:0 0 8px}.placeholder p{color:#8da5bb;max-width:570px;margin:0}.panel{background:#111f2f;border:1px solid #294057;border-radius:12px;padding:18px 22px;margin-top:24px}summary{cursor:pointer;font-weight:600}.run{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #294057;padding:15px 0}.run:first-child{margin-top:16px}.run small{display:block;color:#adc0d3}.links{display:flex;gap:16px;align-items:center;flex-wrap:wrap}button{background:#163145;color:#83d9ff;font:inherit;border:1px solid #37546d;border-radius:7px;padding:6px 12px;cursor:pointer}button:hover{background:#24405a}video{display:block;width:100%;max-height:740px;margin-top:16px}#error{color:#ff8992}#screen-title{margin:0 0 9px}#recording-title{overflow-wrap:anywhere}@media(max-width:600px){body{padding:15px}pre{font-size:13px}.panel{padding:15px}}
+</style></head><body>
+<header class="bar"><div><div class="tag">LOCAL LAB · SYNTHETIC DATA</div><h1>Zabbix live PoC</h1></div><span class="pill" id="status" role="status">Checking status…</span></header>
+<p class="muted">Start <a href="/mac-client.py" download>mac_client.py</a> on your Mac. This page only watches the run.</p>
+<pre>python3 ~/Downloads/mac_client.py --output ~/Downloads/zabbix-poc</pre>
+<p id="error" role="alert" hidden></p>
+<h2 id="screen-title">Live terminal</h2>
+<div class="screen">
+  <div class="placeholder" id="placeholder"><h2 id="waiting-title">Waiting for your Mac script</h2><p id="waiting-detail">The screen stays clear until you start a new run.</p></div>
+  <img id="screen" alt="Current live test terminal" width="1920" height="1080" hidden>
+</div>
+<details class="panel" id="history"><summary>Saved recordings <span id="history-count"></span></summary>
+  <p class="muted">Choose a completed run to view or download it.</p><div id="runs"></div>
+  <section id="selected-recording" hidden><h2 id="recording-title"></h2><video id="video" controls preload="none"></video></section>
+</details>
+<script>
+const $=id=>document.getElementById(id);
+let state=null,activeRun=null,frameGeneration=0,frameBusy=false,historySignature='',updating=false;
+function clearPreview(title,detail){
+  frameGeneration++;$('screen').hidden=true;$('screen').removeAttribute('src');$('placeholder').hidden=false;
+  $('waiting-title').textContent=title;$('waiting-detail').textContent=detail;
+}
+function clearRecording(){const video=$('video');video.pause();video.removeAttribute('src');video.load();$('selected-recording').hidden=true;}
+function renderHistory(runs){
+  const signature=JSON.stringify(runs.map(r=>[r.id,r.ready,r.result.disposition,r.result.client_mode]));
+  if(signature===historySignature)return;historySignature=signature;
+  const completed=runs.filter(r=>r.ready);$('history-count').textContent=completed.length?'('+completed.length+')':'';$('runs').replaceChildren();
+  if(!completed.length){const p=document.createElement('p');p.className='muted';p.textContent='No completed recordings yet.';$('runs').append(p);return;}
+  for(const run of completed){
+    const row=document.createElement('div');row.className='run';const label=document.createElement('div');label.textContent=run.id;
+    const detail=document.createElement('small');detail.textContent=(run.result.client_mode==='mac'?'Mac client':'Server-local client')+' · '+(run.result.disposition||'completed');label.append(detail);
+    const links=document.createElement('div');links.className='links';const base='/runs/'+encodeURIComponent(run.id);
+    const view=document.createElement('button');view.type='button';view.textContent='View recording';view.onclick=()=>{clearRecording();$('recording-title').textContent=run.id;$('selected-recording').hidden=false;$('video').src=base+'/live-poc.mp4';};links.append(view);
+    for(const [text,suffix] of [['Download MP4','/live-poc.mp4'],['Evidence ZIP','.zip']]){const a=document.createElement('a');a.textContent=text;a.href=base+suffix;a.download=run.id+(suffix==='.zip'?'.zip':'.mp4');links.append(a);}
+    row.append(label,links);$('runs').append(row);
+  }
+}
+async function update(){
+  if(updating)return;updating=true;
+  try{
+    const response=await fetch('/status',{cache:'no-store'});if(response.status===401){location.reload();return;}if(!response.ok)throw Error('Status unavailable');
+    const next=await response.json();const changedRun=next.running&&next.run_id!==activeRun;
+    state=next;$('error').hidden=true;
+    if(changedRun){activeRun=next.run_id;clearRecording();$('history').open=false;clearPreview('Preparing your run','The live terminal will appear when recording starts.');}
+    if(!next.running){
+      activeRun=null;$('status').textContent='Ready';$('screen-title').textContent='Live terminal';
+      clearPreview('Waiting for your Mac script','The screen stays clear until you start a new run.');
+    }else if(!next.capture_active){
+      $('status').textContent=next.phase||'Preparing';$('screen-title').textContent='Live terminal';
+      clearPreview(next.capture_complete?'Saving your recording':'Preparing your run',next.capture_complete?'Your video will appear under Saved recordings.':'The live terminal will appear when recording starts.');
+    }else{
+      $('status').textContent='Recording';$('screen-title').textContent=next.await_client?'Live terminal · waiting for your Mac':'Live terminal · running';
+      if($('screen').hidden){$('waiting-title').textContent='Connecting to the live terminal';$('waiting-detail').textContent='Your recording is in progress.';}
+    }
+    renderHistory(next.runs||[]);
+  }catch(error){state=null;activeRun=null;$('status').textContent='Disconnected';clearPreview('Waiting for the lab connection','The viewer will reconnect automatically.');$('error').textContent=error.message;$('error').hidden=false;}
+  finally{updating=false;}
+}
+function refreshFrame(){
+  if(frameBusy||!state?.running||!state.capture_active||!activeRun)return;
+  const run=activeRun,generation=frameGeneration;frameBusy=true;const image=new Image();
+  image.onload=()=>{frameBusy=false;if(state?.running&&state.capture_active&&activeRun===run&&frameGeneration===generation){$('screen').src=image.src;$('screen').hidden=false;$('placeholder').hidden=true;}};
+  image.onerror=()=>{frameBusy=false;if(activeRun===run&&frameGeneration===generation)clearPreview('Waiting for the live terminal','The viewer will reconnect automatically.');};
+  image.src='/frame.jpg?run='+encodeURIComponent(run)+'&t='+Date.now();
+}
+setInterval(update,1200);setInterval(refreshFrame,1000);update();
+</script></body></html>

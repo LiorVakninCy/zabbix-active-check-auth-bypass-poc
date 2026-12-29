@@ -1,0 +1,13 @@
+/work/
+/lab/build/
+/lab/runs/
+/lab/cleanup-receipt.json
+/lab/resource-ledger.json
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+*.psk
+access.json
+server.json
+record.lock

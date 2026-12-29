@@ -1,0 +1,20 @@
+{
+  "original_filename": "Screen Recording 2026-12-29 at 10.51.12.mov",
+  "repository_path": "media/mac-screen-recording.mov",
+  "sha256": "ba074d278f362bfdbd825f20fd9c493f75b90da417aaeb992c2dddc6476f0a8e",
+  "bytes": 1825785,
+  "duration_seconds": 79.267,
+  "width": 3440,
+  "height": 1440,
+  "has_audio": false,
+  "modified": true,
+  "associated_run": "live-20261229T085122Z-bcb081",
+  "associated_nonce": "1a4150717407",
+  "full_run_disposition": "unresolved",
+  "disclosure_visible": true,
+  "completed_reference_run": "live-20261229T084558Z-a5c105",
+  "source_sha256": "7597944f74ee752422b4085917d60d13ef916de5e1975faa3522f0153b66df3b",
+  "modifications": "Opaque ATTACK_IP/TARGET_IP overlays; re-encoded at 15 fps; no cuts or speed changes; metadata stripped.",
+  "source_file_distributed": false,
+  "frame_rate": 15
+}

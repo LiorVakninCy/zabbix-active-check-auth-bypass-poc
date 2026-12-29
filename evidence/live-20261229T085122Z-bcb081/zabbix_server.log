@@ -1,0 +1,618 @@
+ 30725:20261229:083834.763 Starting Zabbix Server. Zabbix 8.2.0alpha1 (revision {ZABBIX_REVISION}).
+ 30725:20261229:083834.763 ****** Enabled features ******
+ 30725:20261229:083834.763 SNMP monitoring:            NO
+ 30725:20261229:083834.763 IPMI monitoring:            NO
+ 30725:20261229:083834.763 Web monitoring:            YES
+ 30725:20261229:083834.763 VMware monitoring:         YES
+ 30725:20261229:083834.763 SMTP authentication:       YES
+ 30725:20261229:083834.763 ODBC:                       NO
+ 30725:20261229:083834.763 SSH support:                NO
+ 30725:20261229:083834.763 IPv6 support:               NO
+ 30725:20261229:083834.763 TLS support:               YES
+ 30725:20261229:083834.763 ******************************
+ 30725:20261229:083834.763 using configuration file: /work/zabbix_server.conf
+ 30725:20261229:083834.776 current database version (mandatory/optional): 08010002/08010002
+ 30725:20261229:083834.776 required mandatory version: 08010002
+ 30727:20261229:083834.785 starting HA manager
+ 30727:20261229:083834.805 HA manager started in active mode
+ 30725:20261229:083834.807 server #0 started [main process]
+ 30729:20261229:083834.808 server #1 started [supervisor #1]
+ 30729:20261229:083834.820 [configuration syncer #1] thread started
+ 30729:20261229:083834.821 [configuration syncer #1] starting initial configuration cache synchronization
+ 30729:20261229:083835.067 [configuration syncer #1] finished initial configuration cache synchronization
+ 30729:20261229:083835.067 [event manager #1] thread started
+ 30729:20261229:083835.068 [event processor #1] thread started
+ 30729:20261229:083835.068 [event processor #2] thread started
+ 30729:20261229:083835.068 [event processor #3] thread started
+ 30729:20261229:083835.068 [event processor #4] thread started
+ 30729:20261229:083835.068 [event processor #5] thread started
+ 30729:20261229:083835.082 [event processor #6] thread started
+ 30729:20261229:083835.082 [event processor #7] thread started
+ 30729:20261229:083835.082 [event processor #10] thread started
+ 30729:20261229:083835.082 [service manager #1] thread started
+ 30729:20261229:083835.084 [event processor #9] thread started
+ 30754:20261229:083835.084 server #19 started [task manager #1]
+ 30729:20261229:083835.084 [event processor #8] thread started
+ 30756:20261229:083835.094 server #15 started [history syncer #1]
+ 30729:20261229:083835.103 [preprocessing manager #1] thread started
+ 30759:20261229:083835.104 server #4 started [alert manager #1]
+ 30729:20261229:083835.104 [preprocessing worker #2] thread started
+ 30729:20261229:083835.104 [preprocessing worker #1] thread started
+ 30729:20261229:083835.105 [preprocessing worker #3] thread started
+ 30729:20261229:083835.105 [preprocessing worker #4] thread started
+ 30729:20261229:083835.105 [preprocessing worker #5] thread started
+ 30729:20261229:083835.105 [preprocessing worker #9] thread started
+ 30764:20261229:083835.105 server #5 started [alerter #1]
+ 30729:20261229:083835.105 [preprocessing worker #7] thread started
+ 30729:20261229:083835.105 [preprocessing worker #16] thread started
+ 30729:20261229:083835.105 [preprocessing worker #15] thread started
+ 30729:20261229:083835.106 [preprocessing worker #10] thread started
+ 30729:20261229:083835.106 [preprocessing worker #11] thread started
+ 30779:20261229:083835.106 server #7 started [alerter #3]
+ 30729:20261229:083835.106 [preprocessing worker #13] thread started
+ 30729:20261229:083835.106 [preprocessing worker #14] thread started
+ 30729:20261229:083835.106 [preprocessing worker #8] thread started
+ 30775:20261229:083835.107 server #6 started [alerter #2]
+ 30780:20261229:083835.107 server #9 started [lld manager #1]
+ 30729:20261229:083835.107 [preprocessing worker #12] thread started
+ 30729:20261229:083835.107 [preprocessing worker #6] thread started
+ 30781:20261229:083835.108 server #10 started [lld worker #1]
+ 30782:20261229:083835.108 server #11 started [lld worker #2]
+ 30784:20261229:083835.110 server #13 started [timer #1]
+ 30786:20261229:083835.111 server #14 started [browser poller #1]
+ 30783:20261229:083835.111 server #12 started [housekeeper #1]
+ 30788:20261229:083835.112 server #16 started [escalator #1]
+ 30791:20261229:083835.114 server #17 started [proxy poller #1]
+ 30792:20261229:083835.114 server #18 started [self-monitoring #1]
+ 30793:20261229:083835.115 server #20 started [trapper #1]
+ 30794:20261229:083835.115 server #21 started [trapper #2]
+ 30795:20261229:083835.116 server #22 started [alert syncer #1]
+ 30799:20261229:083835.122 server #23 started [history poller #1]
+ 30803:20261229:083835.122 server #25 started [history poller #3]
+ 30801:20261229:083835.123 server #24 started [history poller #2]
+ 30808:20261229:083835.126 server #28 started [availability manager #1]
+ 30804:20261229:083835.126 server #26 started [history poller #4]
+ 30806:20261229:083835.128 server #27 started [history poller #5]
+ 30810:20261229:083835.128 server #30 started [odbc poller #1]
+ 30809:20261229:083835.128 server #29 started [trigger housekeeper #1]
+ 30812:20261229:083835.129 server #32 started [telemetry query poller #1]
+ 30814:20261229:083835.130 server #34 started [snmp poller #1]
+ 30813:20261229:083835.131 server #33 started [agent poller #1]
+ 30812:20261229:083835.131 thread started
+ 30811:20261229:083835.131 server #31 started [http agent poller #1]
+ 30814:20261229:083835.131 thread started
+ 30811:20261229:083835.132 thread started
+ 30820:20261229:083835.132 server #35 started [configuration syncer worker #1]
+ 30813:20261229:083835.132 thread started
+ 30822:20261229:083835.133 server #36 started [internal poller #1]
+ 30825:20261229:083835.135 server #38 started [internal poller #3]
+ 30824:20261229:083835.135 server #37 started [internal poller #2]
+ 30826:20261229:083835.136 server #39 started [proxy group manager #1]
+ 30729:20261229:083837.491 [configuration syncer #1] forced reloading of the configuration cache
+ 30729:20261229:083837.491 [service manager #1] forced reloading of the service manager cache
+ 30729:20261229:083837.508 [service manager #1] finished forced reloading of the service manager cache
+ 30729:20261229:083837.532 [configuration syncer #1] finished forced reloading of the configuration cache
+ 30756:20261229:083839.148 item "Zabbix server:zabbix[process,http poller,avg,busy]" became not supported: No "http poller" processes started.
+ 30756:20261229:083840.155 item "Zabbix server:zabbix[process,icmp pinger,avg,busy]" became not supported: No "icmp pinger" processes started.
+ 30756:20261229:083841.170 item "Zabbix server:zabbix[process,ipmi poller,avg,busy]" became not supported: No "ipmi poller" processes started.
+ 30756:20261229:083842.176 item "Zabbix server:zabbix[process,java poller,avg,busy]" became not supported: No "java poller" processes started.
+ 30756:20261229:083844.187 item "Zabbix server:zabbix[process,poller,avg,busy]" became not supported: No "poller" processes started.
+ 30794:20261229:083846.601 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 30756:20261229:083847.216 item "Zabbix server:zabbix[process,snmp trapper,avg,busy]" became not supported: No "snmp trapper" processes started.
+ 30756:20261229:083847.216 item "Zabbix server:zabbix[process,ipmi manager,avg,busy]" became not supported: No "ipmi manager" processes started.
+ 30813:20261229:083848.133 Zabbix agent item "system.swap.size[,free]" on host "Zabbix server" failed: first network error, wait for 15 seconds
+ 30756:20261229:083848.225 item "Zabbix server:zabbix[process,vmware collector,avg,busy]" became not supported: No "vmware collector" processes started.
+ 30756:20261229:083850.234 item "Zabbix server:zabbix[process,unreachable poller,avg,busy]" became not supported: No "unreachable poller" processes started.
+ 30756:20261229:083855.250 item "Zabbix server:zabbix[vmware,buffer,pused]" became not supported: No "vmware collector" processes started.
+ 30756:20261229:083858.170 item "Zabbix server:zabbix[process,report writer,avg,busy]" became not supported: No "report writer" processes started.
+ 30756:20261229:083859.175 item "Zabbix server:zabbix[process,report manager,avg,busy]" became not supported: No "report manager" processes started.
+ 30813:20261229:083903.133 Zabbix agent item "vfs.dev.get[disk_stats,.*]" on host "Zabbix server" failed: another network error, wait for 15 seconds
+ 30756:20261229:083917.194 item "Zabbix server:zabbix[discovery_queue]" became not supported: discoverer is not initialized: please check "StartDiscoverers" configuration parameter
+ 30813:20261229:083918.132 Zabbix agent item "system.cpu.intr" on host "Zabbix server" failed: another network error, wait for 15 seconds
+ 30756:20261229:083918.197 item "Zabbix server:zabbix[process,discovery manager,avg,busy]" became not supported: No "discovery manager" processes started.
+ 30756:20261229:083919.202 item "Zabbix server:zabbix[process,discovery worker,avg,busy]" became not supported: No "discovery worker" processes started.
+ 30794:20261229:083926.636 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 30756:20261229:083928.217 item "Zabbix server:zabbix[connector_queue]" became not supported: connector is not initialized: please check "StartConnectors" configuration parameter
+ 30729:20261229:083928.398 [configuration syncer #1] forced reloading of the configuration cache
+ 30729:20261229:083928.398 [service manager #1] forced reloading of the service manager cache
+ 30729:20261229:083928.402 [service manager #1] finished forced reloading of the service manager cache
+ 30729:20261229:083928.440 [configuration syncer #1] finished forced reloading of the configuration cache
+ 30756:20261229:083929.222 item "Zabbix server:zabbix[process,connector manager,avg,busy]" became not supported: No "connector manager" processes started.
+ 30756:20261229:083930.226 item "Zabbix server:zabbix[process,connector worker,avg,busy]" became not supported: No "connector worker" processes started.
+ 30793:20261229:083930.432 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 30813:20261229:083933.134 temporarily disabling Zabbix agent checks on host "Zabbix server": interface unavailable
+ 30794:20261229:084017.177 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 30729:20261229:084340.497 [event processor #10] thread stopped
+ 30725:20261229:084410.951 Got signal [signal:15(SIGTERM),sender_pid:30980,sender_uid:0,reason:0]. Exiting ...
+ 30756:20261229:084410.951 syncing history data in progress... 
+ 30756:20261229:084410.951 syncing history data done
+ 30756:20261229:084410.952 syncing trend data in progress... 
+ 30729:20261229:084410.952 [preprocessing worker #16] thread stopped
+ 30729:20261229:084410.952 [preprocessing worker #10] thread stopped
+ 30729:20261229:084410.952 [preprocessing worker #15] thread stopped
+ 30729:20261229:084410.952 [preprocessing worker #13] thread stopped
+ 30729:20261229:084410.953 [preprocessing worker #12] thread stopped
+ 30729:20261229:084410.953 [preprocessing worker #1] thread stopped
+ 30729:20261229:084410.953 [preprocessing worker #3] thread stopped
+ 30729:20261229:084410.953 [preprocessing worker #9] thread stopped
+ 30729:20261229:084410.953 [preprocessing worker #8] thread stopped
+ 30729:20261229:084410.955 [preprocessing worker #7] thread stopped
+ 30729:20261229:084410.955 [preprocessing worker #5] thread stopped
+ 30811:20261229:084410.955 thread stopped
+ 30729:20261229:084410.955 [preprocessing worker #4] thread stopped
+ 30729:20261229:084410.955 [preprocessing worker #14] thread stopped
+ 30729:20261229:084410.955 [preprocessing worker #6] thread stopped
+ 30729:20261229:084410.955 [preprocessing worker #2] thread stopped
+ 30756:20261229:084410.956 syncing trend data... 100.000000%
+ 30756:20261229:084410.956 syncing trend data done
+ 30812:20261229:084410.958 thread stopped
+ 30814:20261229:084410.958 thread stopped
+ 30813:20261229:084410.958 thread stopped
+ 30727:20261229:084410.959 HA manager has been paused
+ 30729:20261229:084410.959 [preprocessing worker #11] thread stopped
+ 30729:20261229:084410.960 [event processor #4] thread stopped
+ 30729:20261229:084410.960 [event processor #2] thread stopped
+ 30729:20261229:084410.961 [event processor #8] thread stopped
+ 30729:20261229:084410.962 [event processor #3] thread stopped
+ 30729:20261229:084410.962 [event processor #7] thread stopped
+ 30729:20261229:084410.962 [event processor #5] thread stopped
+ 30729:20261229:084410.962 [event processor #9] thread stopped
+ 30729:20261229:084410.962 [event processor #1] thread stopped
+ 30729:20261229:084410.964 [event processor #6] thread stopped
+ 30793:20261229:084410.964 server #20 stopped [trapper #1]
+ 30729:20261229:084410.965 [supervisor #1] stopped
+ 30794:20261229:084410.968 server #21 stopped [trapper #2]
+ 30727:20261229:084411.280 HA manager has been stopped
+ 30725:20261229:084411.385 Zabbix Server stopped. Zabbix 8.2.0alpha1 (revision {ZABBIX_REVISION}).
+ 31132:20261229:084432.360 Starting Zabbix Server. Zabbix 8.2.0alpha1 (revision {ZABBIX_REVISION}).
+ 31132:20261229:084432.360 ****** Enabled features ******
+ 31132:20261229:084432.360 SNMP monitoring:            NO
+ 31132:20261229:084432.360 IPMI monitoring:            NO
+ 31132:20261229:084432.360 Web monitoring:            YES
+ 31132:20261229:084432.360 VMware monitoring:         YES
+ 31132:20261229:084432.360 SMTP authentication:       YES
+ 31132:20261229:084432.360 ODBC:                       NO
+ 31132:20261229:084432.360 SSH support:                NO
+ 31132:20261229:084432.360 IPv6 support:               NO
+ 31132:20261229:084432.360 TLS support:               YES
+ 31132:20261229:084432.360 ******************************
+ 31132:20261229:084432.360 using configuration file: /work/zabbix_server.conf
+ 31132:20261229:084432.373 current database version (mandatory/optional): 08010002/08010002
+ 31132:20261229:084432.373 required mandatory version: 08010002
+ 31134:20261229:084432.382 starting HA manager
+ 31134:20261229:084432.392 HA manager started in active mode
+ 31132:20261229:084432.393 server #0 started [main process]
+ 31136:20261229:084432.395 server #1 started [supervisor #1]
+ 31136:20261229:084432.406 [configuration syncer #1] thread started
+ 31136:20261229:084432.406 [configuration syncer #1] starting initial configuration cache synchronization
+ 31136:20261229:084432.630 [configuration syncer #1] finished initial configuration cache synchronization
+ 31136:20261229:084432.630 [event manager #1] thread started
+ 31136:20261229:084432.631 [event processor #2] thread started
+ 31136:20261229:084432.631 [event processor #1] thread started
+ 31136:20261229:084432.631 [event processor #3] thread started
+ 31136:20261229:084432.631 [event processor #4] thread started
+ 31136:20261229:084432.637 [event processor #6] thread started
+ 31136:20261229:084432.637 [event processor #7] thread started
+ 31136:20261229:084432.637 [event processor #9] thread started
+ 31136:20261229:084432.638 [event processor #10] thread started
+ 31136:20261229:084432.638 [event processor #8] thread started
+ 31136:20261229:084432.638 [service manager #1] thread started
+ 31136:20261229:084432.638 [event processor #5] thread started
+ 31158:20261229:084432.639 server #19 started [task manager #1]
+ 31160:20261229:084432.647 server #15 started [history syncer #1]
+ 31136:20261229:084432.654 [preprocessing manager #1] thread started
+ 31136:20261229:084432.655 [preprocessing worker #1] thread started
+ 31163:20261229:084432.655 server #4 started [alert manager #1]
+ 31136:20261229:084432.656 [preprocessing worker #2] thread started
+ 31136:20261229:084432.656 [preprocessing worker #5] thread started
+ 31136:20261229:084432.656 [preprocessing worker #7] thread started
+ 31136:20261229:084432.656 [preprocessing worker #3] thread started
+ 31136:20261229:084432.656 [preprocessing worker #6] thread started
+ 31136:20261229:084432.656 [preprocessing worker #11] thread started
+ 31136:20261229:084432.657 [preprocessing worker #13] thread started
+ 31136:20261229:084432.657 [preprocessing worker #8] thread started
+ 31136:20261229:084432.657 [preprocessing worker #9] thread started
+ 31136:20261229:084432.657 [preprocessing worker #10] thread started
+ 31136:20261229:084432.657 [preprocessing worker #4] thread started
+ 31136:20261229:084432.657 [preprocessing worker #12] thread started
+ 31136:20261229:084432.657 [preprocessing worker #14] thread started
+ 31136:20261229:084432.657 [preprocessing worker #15] thread started
+ 31136:20261229:084432.657 [preprocessing worker #16] thread started
+ 31183:20261229:084432.658 server #7 started [alerter #3]
+ 31179:20261229:084432.658 server #6 started [alerter #2]
+ 31170:20261229:084432.658 server #5 started [alerter #1]
+ 31184:20261229:084432.659 server #9 started [lld manager #1]
+ 31185:20261229:084432.659 server #10 started [lld worker #1]
+ 31186:20261229:084432.660 server #11 started [lld worker #2]
+ 31187:20261229:084432.661 server #12 started [housekeeper #1]
+ 31188:20261229:084432.661 server #13 started [timer #1]
+ 31190:20261229:084432.662 server #14 started [browser poller #1]
+ 31192:20261229:084432.662 server #16 started [escalator #1]
+ 31194:20261229:084432.664 server #17 started [proxy poller #1]
+ 31197:20261229:084432.664 server #20 started [trapper #1]
+ 31198:20261229:084432.665 server #21 started [trapper #2]
+ 31199:20261229:084432.666 server #22 started [alert syncer #1]
+ 31195:20261229:084432.666 server #18 started [self-monitoring #1]
+ 31200:20261229:084432.666 server #23 started [history poller #1]
+ 31201:20261229:084432.667 server #24 started [history poller #2]
+ 31204:20261229:084432.668 server #25 started [history poller #3]
+ 31208:20261229:084432.670 server #27 started [history poller #5]
+ 31206:20261229:084432.670 server #26 started [history poller #4]
+ 31210:20261229:084432.673 server #29 started [trigger housekeeper #1]
+ 31211:20261229:084432.674 server #30 started [odbc poller #1]
+ 31209:20261229:084432.674 server #28 started [availability manager #1]
+ 31212:20261229:084432.674 server #31 started [http agent poller #1]
+ 31212:20261229:084432.675 thread started
+ 31216:20261229:084432.676 server #32 started [telemetry query poller #1]
+ 31216:20261229:084432.676 thread started
+ 31219:20261229:084432.677 server #33 started [agent poller #1]
+ 31220:20261229:084432.678 server #34 started [snmp poller #1]
+ 31221:20261229:084432.678 server #35 started [configuration syncer worker #1]
+ 31219:20261229:084432.679 thread started
+ 31225:20261229:084432.680 server #36 started [internal poller #1]
+ 31220:20261229:084432.681 thread started
+ 31233:20261229:084432.683 server #38 started [internal poller #3]
+ 31231:20261229:084432.683 server #37 started [internal poller #2]
+ 31234:20261229:084432.684 server #39 started [proxy group manager #1]
+ 31136:20261229:084434.745 [configuration syncer #1] forced reloading of the configuration cache
+ 31136:20261229:084434.745 [service manager #1] forced reloading of the service manager cache
+ 31136:20261229:084434.755 [service manager #1] finished forced reloading of the service manager cache
+ 31136:20261229:084434.783 [configuration syncer #1] finished forced reloading of the configuration cache
+ 31160:20261229:084439.700 item "Zabbix server:zabbix[process,http poller,avg,busy]" became not supported: No "http poller" processes started.
+ 31160:20261229:084440.707 item "Zabbix server:zabbix[process,icmp pinger,avg,busy]" became not supported: No "icmp pinger" processes started.
+ 31160:20261229:084441.719 item "Zabbix server:zabbix[process,ipmi poller,avg,busy]" became not supported: No "ipmi poller" processes started.
+ 31160:20261229:084442.727 item "Zabbix server:zabbix[process,java poller,avg,busy]" became not supported: No "java poller" processes started.
+ 31198:20261229:084443.788 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 31160:20261229:084444.736 item "Zabbix server:zabbix[process,poller,avg,busy]" became not supported: No "poller" processes started.
+ 31160:20261229:084447.746 item "Zabbix server:zabbix[process,snmp trapper,avg,busy]" became not supported: No "snmp trapper" processes started.
+ 31160:20261229:084447.746 item "Zabbix server:zabbix[process,ipmi manager,avg,busy]" became not supported: No "ipmi manager" processes started.
+ 31219:20261229:084448.679 Zabbix agent item "system.swap.size[,free]" on host "Zabbix server" failed: first network error, wait for 15 seconds
+ 31160:20261229:084448.751 item "Zabbix server:zabbix[process,vmware collector,avg,busy]" became not supported: No "vmware collector" processes started.
+ 31160:20261229:084450.760 item "Zabbix server:zabbix[process,unreachable poller,avg,busy]" became not supported: No "unreachable poller" processes started.
+ 31160:20261229:084455.777 item "Zabbix server:zabbix[vmware,buffer,pused]" became not supported: No "vmware collector" processes started.
+ 31160:20261229:084458.726 item "Zabbix server:zabbix[process,report writer,avg,busy]" became not supported: No "report writer" processes started.
+ 31160:20261229:084459.734 item "Zabbix server:zabbix[process,report manager,avg,busy]" became not supported: No "report manager" processes started.
+ 31219:20261229:084503.679 Zabbix agent item "vfs.dev.get[disk_stats,.*]" on host "Zabbix server" failed: another network error, wait for 15 seconds
+ 31160:20261229:084517.745 item "Zabbix server:zabbix[discovery_queue]" became not supported: discoverer is not initialized: please check "StartDiscoverers" configuration parameter
+ 31160:20261229:084518.747 item "Zabbix server:zabbix[process,discovery manager,avg,busy]" became not supported: No "discovery manager" processes started.
+ 31219:20261229:084519.679 Zabbix agent item "system.cpu.intr" on host "Zabbix server" failed: another network error, wait for 15 seconds
+ 31160:20261229:084519.752 item "Zabbix server:zabbix[process,discovery worker,avg,busy]" became not supported: No "discovery worker" processes started.
+ 31198:20261229:084523.926 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 31136:20261229:084525.800 [configuration syncer #1] forced reloading of the configuration cache
+ 31136:20261229:084525.800 [service manager #1] forced reloading of the service manager cache
+ 31136:20261229:084525.804 [service manager #1] finished forced reloading of the service manager cache
+ 31136:20261229:084525.824 [configuration syncer #1] finished forced reloading of the configuration cache
+ 31197:20261229:084527.836 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 31160:20261229:084528.764 item "Zabbix server:zabbix[connector_queue]" became not supported: connector is not initialized: please check "StartConnectors" configuration parameter
+ 31160:20261229:084529.769 item "Zabbix server:zabbix[process,connector manager,avg,busy]" became not supported: No "connector manager" processes started.
+ 31160:20261229:084530.776 item "Zabbix server:zabbix[process,connector worker,avg,busy]" became not supported: No "connector worker" processes started.
+ 31219:20261229:084534.681 temporarily disabling Zabbix agent checks on host "Zabbix server": interface unavailable
+ 31132:20261229:084558.351 Got signal [signal:15(SIGTERM),sender_pid:31644,sender_uid:0,reason:0]. Exiting ...
+ 31160:20261229:084558.351 syncing history data in progress... 
+ 31160:20261229:084558.351 syncing history data done
+ 31212:20261229:084558.351 thread stopped
+ 31160:20261229:084558.352 syncing trend data in progress... 
+ 31216:20261229:084558.352 thread stopped
+ 31220:20261229:084558.352 thread stopped
+ 31219:20261229:084558.354 thread stopped
+ 31136:20261229:084558.355 [preprocessing worker #3] thread stopped
+ 31136:20261229:084558.355 [preprocessing worker #13] thread stopped
+ 31136:20261229:084558.355 [preprocessing worker #10] thread stopped
+ 31136:20261229:084558.355 [preprocessing worker #6] thread stopped
+ 31136:20261229:084558.355 [preprocessing worker #16] thread stopped
+ 31136:20261229:084558.356 [preprocessing worker #1] thread stopped
+ 31136:20261229:084558.356 [preprocessing worker #7] thread stopped
+ 31136:20261229:084558.356 [preprocessing worker #5] thread stopped
+ 31136:20261229:084558.356 [preprocessing worker #11] thread stopped
+ 31136:20261229:084558.356 [preprocessing worker #14] thread stopped
+ 31136:20261229:084558.356 [preprocessing worker #15] thread stopped
+ 31136:20261229:084558.356 [preprocessing worker #4] thread stopped
+ 31136:20261229:084558.358 [preprocessing worker #9] thread stopped
+ 31136:20261229:084558.358 [preprocessing worker #12] thread stopped
+ 31136:20261229:084558.358 [preprocessing worker #2] thread stopped
+ 31134:20261229:084558.358 HA manager has been paused
+ 31136:20261229:084558.360 [preprocessing worker #8] thread stopped
+ 31198:20261229:084558.361 server #21 stopped [trapper #2]
+ 31197:20261229:084558.361 server #20 stopped [trapper #1]
+ 31160:20261229:084558.363 syncing trend data... 100.000000%
+ 31160:20261229:084558.363 syncing trend data done
+ 31136:20261229:084558.366 [event processor #1] thread stopped
+ 31136:20261229:084558.366 [event processor #4] thread stopped
+ 31136:20261229:084558.366 [event processor #2] thread stopped
+ 31136:20261229:084558.366 [event processor #10] thread stopped
+ 31136:20261229:084558.366 [event processor #6] thread stopped
+ 31136:20261229:084558.366 [event processor #7] thread stopped
+ 31136:20261229:084558.366 [event processor #9] thread stopped
+ 31136:20261229:084558.366 [event processor #5] thread stopped
+ 31136:20261229:084558.366 [event processor #3] thread stopped
+ 31136:20261229:084558.366 [event processor #8] thread stopped
+ 31136:20261229:084558.367 [supervisor #1] stopped
+ 31134:20261229:084558.675 HA manager has been stopped
+ 31132:20261229:084558.780 Zabbix Server stopped. Zabbix 8.2.0alpha1 (revision {ZABBIX_REVISION}).
+ 31787:20261229:084619.316 Starting Zabbix Server. Zabbix 8.2.0alpha1 (revision {ZABBIX_REVISION}).
+ 31787:20261229:084619.316 ****** Enabled features ******
+ 31787:20261229:084619.316 SNMP monitoring:            NO
+ 31787:20261229:084619.316 IPMI monitoring:            NO
+ 31787:20261229:084619.316 Web monitoring:            YES
+ 31787:20261229:084619.316 VMware monitoring:         YES
+ 31787:20261229:084619.316 SMTP authentication:       YES
+ 31787:20261229:084619.316 ODBC:                       NO
+ 31787:20261229:084619.316 SSH support:                NO
+ 31787:20261229:084619.316 IPv6 support:               NO
+ 31787:20261229:084619.316 TLS support:               YES
+ 31787:20261229:084619.316 ******************************
+ 31787:20261229:084619.316 using configuration file: /work/zabbix_server.conf
+ 31787:20261229:084619.330 current database version (mandatory/optional): 08010002/08010002
+ 31787:20261229:084619.330 required mandatory version: 08010002
+ 31789:20261229:084619.339 starting HA manager
+ 31789:20261229:084619.358 HA manager started in active mode
+ 31787:20261229:084619.359 server #0 started [main process]
+ 31791:20261229:084619.360 server #1 started [supervisor #1]
+ 31791:20261229:084619.371 [configuration syncer #1] thread started
+ 31791:20261229:084619.371 [configuration syncer #1] starting initial configuration cache synchronization
+ 31791:20261229:084619.600 [configuration syncer #1] finished initial configuration cache synchronization
+ 31791:20261229:084619.601 [event manager #1] thread started
+ 31791:20261229:084619.601 [event processor #1] thread started
+ 31791:20261229:084619.601 [event processor #3] thread started
+ 31791:20261229:084619.602 [event processor #2] thread started
+ 31791:20261229:084619.602 [event processor #5] thread started
+ 31791:20261229:084619.611 [event processor #4] thread started
+ 31791:20261229:084619.611 [event processor #6] thread started
+ 31791:20261229:084619.612 [event processor #7] thread started
+ 31791:20261229:084619.612 [event processor #10] thread started
+ 31791:20261229:084619.612 [event processor #9] thread started
+ 31791:20261229:084619.612 [event processor #8] thread started
+ 31791:20261229:084619.612 [service manager #1] thread started
+ 31813:20261229:084619.612 server #19 started [task manager #1]
+ 31815:20261229:084619.624 server #15 started [history syncer #1]
+ 31791:20261229:084619.631 [preprocessing manager #1] thread started
+ 31791:20261229:084619.632 [preprocessing worker #1] thread started
+ 31791:20261229:084619.632 [preprocessing worker #2] thread started
+ 31791:20261229:084619.632 [preprocessing worker #4] thread started
+ 31791:20261229:084619.633 [preprocessing worker #3] thread started
+ 31791:20261229:084619.633 [preprocessing worker #7] thread started
+ 31820:20261229:084619.633 server #4 started [alert manager #1]
+ 31791:20261229:084619.633 [preprocessing worker #10] thread started
+ 31791:20261229:084619.633 [preprocessing worker #11] thread started
+ 31791:20261229:084619.633 [preprocessing worker #5] thread started
+ 31791:20261229:084619.633 [preprocessing worker #9] thread started
+ 31791:20261229:084619.633 [preprocessing worker #6] thread started
+ 31791:20261229:084619.633 [preprocessing worker #8] thread started
+ 31829:20261229:084619.634 server #5 started [alerter #1]
+ 31791:20261229:084619.634 [preprocessing worker #12] thread started
+ 31791:20261229:084619.634 [preprocessing worker #13] thread started
+ 31791:20261229:084619.634 [preprocessing worker #14] thread started
+ 31791:20261229:084619.634 [preprocessing worker #15] thread started
+ 31791:20261229:084619.634 [preprocessing worker #16] thread started
+ 31836:20261229:084619.634 server #6 started [alerter #2]
+ 31837:20261229:084619.635 server #7 started [alerter #3]
+ 31839:20261229:084619.636 server #9 started [lld manager #1]
+ 31840:20261229:084619.636 server #10 started [lld worker #1]
+ 31841:20261229:084619.637 server #11 started [lld worker #2]
+ 31842:20261229:084619.637 server #12 started [housekeeper #1]
+ 31846:20261229:084619.640 server #13 started [timer #1]
+ 31847:20261229:084619.641 server #14 started [browser poller #1]
+ 31849:20261229:084619.642 server #16 started [escalator #1]
+ 31853:20261229:084619.644 server #20 started [trapper #1]
+ 31850:20261229:084619.644 server #17 started [proxy poller #1]
+ 31854:20261229:084619.644 server #21 started [trapper #2]
+ 31855:20261229:084619.646 server #22 started [alert syncer #1]
+ 31856:20261229:084619.646 server #23 started [history poller #1]
+ 31851:20261229:084619.646 server #18 started [self-monitoring #1]
+ 31859:20261229:084619.647 server #25 started [history poller #3]
+ 31861:20261229:084619.648 server #26 started [history poller #4]
+ 31864:20261229:084619.649 server #28 started [availability manager #1]
+ 31857:20261229:084619.649 server #24 started [history poller #2]
+ 31862:20261229:084619.650 server #27 started [history poller #5]
+ 31865:20261229:084619.652 server #29 started [trigger housekeeper #1]
+ 31868:20261229:084619.653 server #30 started [odbc poller #1]
+ 31872:20261229:084619.654 server #32 started [telemetry query poller #1]
+ 31873:20261229:084619.655 server #33 started [agent poller #1]
+ 31876:20261229:084619.656 server #34 started [snmp poller #1]
+ 31870:20261229:084619.656 server #31 started [http agent poller #1]
+ 31880:20261229:084619.657 server #35 started [configuration syncer worker #1]
+ 31870:20261229:084619.657 thread started
+ 31883:20261229:084619.658 server #36 started [internal poller #1]
+ 31885:20261229:084619.658 server #37 started [internal poller #2]
+ 31873:20261229:084619.659 thread started
+ 31872:20261229:084619.660 thread started
+ 31876:20261229:084619.660 thread started
+ 31889:20261229:084619.662 server #39 started [proxy group manager #1]
+ 31888:20261229:084619.662 server #38 started [internal poller #3]
+ 31873:20261229:084620.657 Zabbix agent item "system.cpu.num" on host "Zabbix server" failed: first network error, wait for 15 seconds
+ 31791:20261229:084621.721 [service manager #1] forced reloading of the service manager cache
+ 31791:20261229:084621.722 [configuration syncer #1] forced reloading of the configuration cache
+ 31791:20261229:084621.728 [service manager #1] finished forced reloading of the service manager cache
+ 31791:20261229:084621.785 [configuration syncer #1] finished forced reloading of the configuration cache
+ 31815:20261229:084628.690 item "Zabbix server:zabbix[connector_queue]" became not supported: connector is not initialized: please check "StartConnectors" configuration parameter
+ 31815:20261229:084629.694 item "Zabbix server:zabbix[process,connector manager,avg,busy]" became not supported: No "connector manager" processes started.
+ 31815:20261229:084630.699 item "Zabbix server:zabbix[process,connector worker,avg,busy]" became not supported: No "connector worker" processes started.
+ 31854:20261229:084632.413 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 31873:20261229:084635.657 Zabbix agent item "system.cpu.util[,interrupt]" on host "Zabbix server" failed: another network error, wait for 15 seconds
+ 31815:20261229:084639.688 item "Zabbix server:zabbix[process,http poller,avg,busy]" became not supported: No "http poller" processes started.
+ 31815:20261229:084640.692 item "Zabbix server:zabbix[process,icmp pinger,avg,busy]" became not supported: No "icmp pinger" processes started.
+ 31815:20261229:084641.698 item "Zabbix server:zabbix[process,ipmi poller,avg,busy]" became not supported: No "ipmi poller" processes started.
+ 31815:20261229:084642.703 item "Zabbix server:zabbix[process,java poller,avg,busy]" became not supported: No "java poller" processes started.
+ 31815:20261229:084644.713 item "Zabbix server:zabbix[process,poller,avg,busy]" became not supported: No "poller" processes started.
+ 31815:20261229:084647.727 item "Zabbix server:zabbix[process,snmp trapper,avg,busy]" became not supported: No "snmp trapper" processes started.
+ 31815:20261229:084647.727 item "Zabbix server:zabbix[process,ipmi manager,avg,busy]" became not supported: No "ipmi manager" processes started.
+ 31815:20261229:084648.732 item "Zabbix server:zabbix[process,vmware collector,avg,busy]" became not supported: No "vmware collector" processes started.
+ 31873:20261229:084650.656 Zabbix agent item "system.swap.size[,free]" on host "Zabbix server" failed: another network error, wait for 15 seconds
+ 31815:20261229:084650.741 item "Zabbix server:zabbix[process,unreachable poller,avg,busy]" became not supported: No "unreachable poller" processes started.
+ 31815:20261229:084655.757 item "Zabbix server:zabbix[vmware,buffer,pused]" became not supported: No "vmware collector" processes started.
+ 31815:20261229:084658.714 item "Zabbix server:zabbix[process,report writer,avg,busy]" became not supported: No "report writer" processes started.
+ 31815:20261229:084659.719 item "Zabbix server:zabbix[process,report manager,avg,busy]" became not supported: No "report manager" processes started.
+ 31873:20261229:084705.656 temporarily disabling Zabbix agent checks on host "Zabbix server": interface unavailable
+ 31853:20261229:084715.466 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 31791:20261229:084717.543 [service manager #1] forced reloading of the service manager cache
+ 31791:20261229:084717.543 [configuration syncer #1] forced reloading of the configuration cache
+ 31791:20261229:084717.547 [service manager #1] finished forced reloading of the service manager cache
+ 31791:20261229:084717.565 [configuration syncer #1] finished forced reloading of the configuration cache
+ 31815:20261229:084717.732 item "Zabbix server:zabbix[discovery_queue]" became not supported: discoverer is not initialized: please check "StartDiscoverers" configuration parameter
+ 31815:20261229:084718.735 item "Zabbix server:zabbix[process,discovery manager,avg,busy]" became not supported: No "discovery manager" processes started.
+ 31815:20261229:084719.741 item "Zabbix server:zabbix[process,discovery worker,avg,busy]" became not supported: No "discovery worker" processes started.
+ 31854:20261229:084719.939 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 31787:20261229:085122.658 Got signal [signal:15(SIGTERM),sender_pid:32424,sender_uid:0,reason:0]. Exiting ...
+ 31815:20261229:085122.658 syncing history data in progress... 
+ 31815:20261229:085122.658 syncing history data done
+ 31815:20261229:085122.659 syncing trend data in progress... 
+ 31876:20261229:085122.659 thread stopped
+ 31873:20261229:085122.659 thread stopped
+ 31789:20261229:085122.661 HA manager has been paused
+ 31870:20261229:085122.661 thread stopped
+ 31791:20261229:085122.661 [preprocessing worker #4] thread stopped
+ 31791:20261229:085122.661 [preprocessing worker #10] thread stopped
+ 31791:20261229:085122.661 [preprocessing worker #13] thread stopped
+ 31872:20261229:085122.662 thread stopped
+ 31815:20261229:085122.664 syncing trend data... 100.000000%
+ 31815:20261229:085122.664 syncing trend data done
+ 31791:20261229:085122.666 [preprocessing worker #14] thread stopped
+ 31791:20261229:085122.666 [preprocessing worker #15] thread stopped
+ 31791:20261229:085122.666 [preprocessing worker #1] thread stopped
+ 31791:20261229:085122.667 [preprocessing worker #7] thread stopped
+ 31791:20261229:085122.667 [preprocessing worker #11] thread stopped
+ 31791:20261229:085122.667 [preprocessing worker #9] thread stopped
+ 31791:20261229:085122.667 [preprocessing worker #5] thread stopped
+ 31791:20261229:085122.668 [preprocessing worker #2] thread stopped
+ 31791:20261229:085122.668 [preprocessing worker #3] thread stopped
+ 31791:20261229:085122.668 [preprocessing worker #6] thread stopped
+ 31791:20261229:085122.669 [preprocessing worker #12] thread stopped
+ 31791:20261229:085122.670 [preprocessing worker #16] thread stopped
+ 31791:20261229:085122.670 [preprocessing worker #8] thread stopped
+ 31853:20261229:085122.672 server #20 stopped [trapper #1]
+ 31791:20261229:085122.673 [event processor #8] thread stopped
+ 31791:20261229:085122.673 [event processor #7] thread stopped
+ 31791:20261229:085122.674 [event processor #1] thread stopped
+ 31791:20261229:085122.674 [event processor #9] thread stopped
+ 31791:20261229:085122.674 [event processor #10] thread stopped
+ 31791:20261229:085122.674 [event processor #5] thread stopped
+ 31791:20261229:085122.674 [event processor #6] thread stopped
+ 31854:20261229:085122.675 server #21 stopped [trapper #2]
+ 31791:20261229:085122.676 [event processor #3] thread stopped
+ 31791:20261229:085122.678 [event processor #4] thread stopped
+ 31791:20261229:085122.678 [event processor #2] thread stopped
+ 31791:20261229:085122.679 [supervisor #1] stopped
+ 31789:20261229:085122.987 HA manager has been stopped
+ 31787:20261229:085123.094 Zabbix Server stopped. Zabbix 8.2.0alpha1 (revision {ZABBIX_REVISION}).
+ 32448:20261229:085146.642 Starting Zabbix Server. Zabbix 8.2.0alpha1 (revision {ZABBIX_REVISION}).
+ 32448:20261229:085146.642 ****** Enabled features ******
+ 32448:20261229:085146.642 SNMP monitoring:            NO
+ 32448:20261229:085146.642 IPMI monitoring:            NO
+ 32448:20261229:085146.642 Web monitoring:            YES
+ 32448:20261229:085146.642 VMware monitoring:         YES
+ 32448:20261229:085146.642 SMTP authentication:       YES
+ 32448:20261229:085146.642 ODBC:                       NO
+ 32448:20261229:085146.642 SSH support:                NO
+ 32448:20261229:085146.642 IPv6 support:               NO
+ 32448:20261229:085146.642 TLS support:               YES
+ 32448:20261229:085146.642 ******************************
+ 32448:20261229:085146.642 using configuration file: /work/zabbix_server.conf
+ 32448:20261229:085146.658 current database version (mandatory/optional): 08010002/08010002
+ 32448:20261229:085146.658 required mandatory version: 08010002
+ 32450:20261229:085146.665 starting HA manager
+ 32450:20261229:085146.679 HA manager started in active mode
+ 32448:20261229:085146.680 server #0 started [main process]
+ 32452:20261229:085146.682 server #1 started [supervisor #1]
+ 32452:20261229:085146.693 [configuration syncer #1] thread started
+ 32452:20261229:085146.694 [configuration syncer #1] starting initial configuration cache synchronization
+ 32452:20261229:085146.945 [configuration syncer #1] finished initial configuration cache synchronization
+ 32452:20261229:085146.946 [event manager #1] thread started
+ 32452:20261229:085146.946 [event processor #1] thread started
+ 32452:20261229:085146.947 [event processor #3] thread started
+ 32452:20261229:085146.947 [event processor #2] thread started
+ 32452:20261229:085146.947 [event processor #5] thread started
+ 32452:20261229:085146.947 [event processor #4] thread started
+ 32452:20261229:085146.959 [event processor #7] thread started
+ 32452:20261229:085146.960 [event processor #10] thread started
+ 32452:20261229:085146.960 [event processor #9] thread started
+ 32452:20261229:085146.960 [event processor #8] thread started
+ 32452:20261229:085146.960 [event processor #6] thread started
+ 32452:20261229:085146.960 [service manager #1] thread started
+ 32474:20261229:085146.961 server #19 started [task manager #1]
+ 32476:20261229:085146.972 server #15 started [history syncer #1]
+ 32452:20261229:085146.978 [preprocessing manager #1] thread started
+ 32452:20261229:085146.979 [preprocessing worker #1] thread started
+ 32452:20261229:085146.979 [preprocessing worker #3] thread started
+ 32452:20261229:085146.979 [preprocessing worker #4] thread started
+ 32452:20261229:085146.979 [preprocessing worker #5] thread started
+ 32452:20261229:085146.980 [preprocessing worker #6] thread started
+ 32452:20261229:085146.980 [preprocessing worker #8] thread started
+ 32452:20261229:085146.980 [preprocessing worker #9] thread started
+ 32452:20261229:085146.980 [preprocessing worker #10] thread started
+ 32452:20261229:085146.980 [preprocessing worker #7] thread started
+ 32491:20261229:085146.980 server #5 started [alerter #1]
+ 32483:20261229:085146.981 server #4 started [alert manager #1]
+ 32452:20261229:085146.981 [preprocessing worker #11] thread started
+ 32452:20261229:085146.981 [preprocessing worker #15] thread started
+ 32452:20261229:085146.981 [preprocessing worker #14] thread started
+ 32452:20261229:085146.981 [preprocessing worker #16] thread started
+ 32452:20261229:085146.981 [preprocessing worker #13] thread started
+ 32452:20261229:085146.981 [preprocessing worker #2] thread started
+ 32452:20261229:085146.982 [preprocessing worker #12] thread started
+ 32497:20261229:085146.982 server #6 started [alerter #2]
+ 32498:20261229:085146.982 server #7 started [alerter #3]
+ 32500:20261229:085146.983 server #9 started [lld manager #1]
+ 32501:20261229:085146.984 server #10 started [lld worker #1]
+ 32502:20261229:085146.985 server #11 started [lld worker #2]
+ 32504:20261229:085146.985 server #12 started [housekeeper #1]
+ 32505:20261229:085146.986 server #13 started [timer #1]
+ 32507:20261229:085146.987 server #14 started [browser poller #1]
+ 32510:20261229:085146.990 server #16 started [escalator #1]
+ 32511:20261229:085146.992 server #17 started [proxy poller #1]
+ 32512:20261229:085146.992 server #18 started [self-monitoring #1]
+ 32513:20261229:085146.994 server #20 started [trapper #1]
+ 32516:20261229:085146.996 server #22 started [alert syncer #1]
+ 32518:20261229:085146.996 server #23 started [history poller #1]
+ 32514:20261229:085146.997 server #21 started [trapper #2]
+ 32519:20261229:085146.997 server #24 started [history poller #2]
+ 32524:20261229:085147.001 server #25 started [history poller #3]
+ 32527:20261229:085147.002 server #27 started [history poller #5]
+ 32530:20261229:085147.003 server #29 started [trigger housekeeper #1]
+ 32526:20261229:085147.004 server #26 started [history poller #4]
+ 32529:20261229:085147.005 server #28 started [availability manager #1]
+ 32534:20261229:085147.008 server #30 started [odbc poller #1]
+ 32535:20261229:085147.009 server #31 started [http agent poller #1]
+ 32537:20261229:085147.010 server #32 started [telemetry query poller #1]
+ 32537:20261229:085147.010 thread started
+ 32535:20261229:085147.010 thread started
+ 32541:20261229:085147.013 server #33 started [agent poller #1]
+ 32542:20261229:085147.013 server #34 started [snmp poller #1]
+ 32541:20261229:085147.014 thread started
+ 32544:20261229:085147.014 server #35 started [configuration syncer worker #1]
+ 32542:20261229:085147.014 thread started
+ 32546:20261229:085147.015 server #36 started [internal poller #1]
+ 32547:20261229:085147.016 server #37 started [internal poller #2]
+ 32549:20261229:085147.016 server #38 started [internal poller #3]
+ 32550:20261229:085147.017 server #39 started [proxy group manager #1]
+ 32476:20261229:085147.978 item "Zabbix server:zabbix[process,snmp trapper,avg,busy]" became not supported: No "snmp trapper" processes started.
+ 32476:20261229:085147.978 item "Zabbix server:zabbix[process,ipmi manager,avg,busy]" became not supported: No "ipmi manager" processes started.
+ 32541:20261229:085148.016 Zabbix agent item "system.swap.size[,free]" on host "Zabbix server" failed: first network error, wait for 15 seconds
+ 32476:20261229:085148.985 item "Zabbix server:zabbix[process,vmware collector,avg,busy]" became not supported: No "vmware collector" processes started.
+ 32452:20261229:085149.078 [configuration syncer #1] forced reloading of the configuration cache
+ 32452:20261229:085149.079 [service manager #1] forced reloading of the service manager cache
+ 32452:20261229:085149.088 [service manager #1] finished forced reloading of the service manager cache
+ 32452:20261229:085149.116 [configuration syncer #1] finished forced reloading of the configuration cache
+ 32476:20261229:085150.996 item "Zabbix server:zabbix[process,unreachable poller,avg,busy]" became not supported: No "unreachable poller" processes started.
+ 32476:20261229:085156.015 item "Zabbix server:zabbix[vmware,buffer,pused]" became not supported: No "vmware collector" processes started.
+ 32476:20261229:085158.038 item "Zabbix server:zabbix[process,report writer,avg,busy]" became not supported: No "report writer" processes started.
+ 32513:20261229:085158.829 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 32476:20261229:085159.042 item "Zabbix server:zabbix[process,report manager,avg,busy]" became not supported: No "report manager" processes started.
+ 32541:20261229:085203.015 Zabbix agent item "system.uptime" on host "Zabbix server" failed: another network error, wait for 15 seconds
+ 32476:20261229:085217.061 item "Zabbix server:zabbix[discovery_queue]" became not supported: discoverer is not initialized: please check "StartDiscoverers" configuration parameter
+ 32541:20261229:085218.014 Zabbix agent item "system.cpu.intr" on host "Zabbix server" failed: another network error, wait for 15 seconds
+ 32476:20261229:085218.063 item "Zabbix server:zabbix[process,discovery manager,avg,busy]" became not supported: No "discovery manager" processes started.
+ 32476:20261229:085219.068 item "Zabbix server:zabbix[process,discovery worker,avg,busy]" became not supported: No "discovery worker" processes started.
+ 32476:20261229:085228.078 item "Zabbix server:zabbix[connector_queue]" became not supported: connector is not initialized: please check "StartConnectors" configuration parameter
+ 32476:20261229:085229.083 item "Zabbix server:zabbix[process,connector manager,avg,busy]" became not supported: No "connector manager" processes started.
+ 32476:20261229:085230.086 item "Zabbix server:zabbix[process,connector worker,avg,busy]" became not supported: No "connector worker" processes started.
+ 32541:20261229:085233.015 temporarily disabling Zabbix agent checks on host "Zabbix server": interface unavailable
+ 32476:20261229:085239.075 item "Zabbix server:zabbix[process,http poller,avg,busy]" became not supported: No "http poller" processes started.
+ 32476:20261229:085240.079 item "Zabbix server:zabbix[process,icmp pinger,avg,busy]" became not supported: No "icmp pinger" processes started.
+ 32476:20261229:085241.084 item "Zabbix server:zabbix[process,ipmi poller,avg,busy]" became not supported: No "ipmi poller" processes started.
+ 32476:20261229:085242.087 item "Zabbix server:zabbix[process,java poller,avg,busy]" became not supported: No "java poller" processes started.
+ 32513:20261229:085244.027 cannot send list of active checks to "127.0.0.1": connection of type "unencrypted" is not allowed for host "live-victim"
+ 32476:20261229:085244.096 item "Zabbix server:zabbix[process,poller,avg,busy]" became not supported: No "poller" processes started.
+ 32452:20261229:085246.039 [service manager #1] forced reloading of the service manager cache
+ 32452:20261229:085246.039 [configuration syncer #1] forced reloading of the configuration cache
+ 32452:20261229:085246.043 [service manager #1] finished forced reloading of the service manager cache
+ 32452:20261229:085246.064 [configuration syncer #1] finished forced reloading of the configuration cache

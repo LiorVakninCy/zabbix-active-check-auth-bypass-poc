@@ -1,0 +1,8 @@
+*.bin binary
+*.mov binary
+*.mp4 binary
+*.png binary
+*.zip binary
+# Preserve original evidence byte-for-byte, including line endings.
+evidence/** -text
+media/** -text

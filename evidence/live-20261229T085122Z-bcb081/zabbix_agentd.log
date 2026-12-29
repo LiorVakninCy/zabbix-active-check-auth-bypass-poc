@@ -1,0 +1,184 @@
+ 32627:20261229:085207.247 Starting Zabbix Agent [live-victim]. Zabbix 8.2.0alpha1 (revision {ZABBIX_REVISION}).
+ 32627:20261229:085207.247 **** Enabled features ****
+ 32627:20261229:085207.247 IPv6 support:           NO
+ 32627:20261229:085207.247 TLS support:           YES
+ 32627:20261229:085207.247 **************************
+ 32627:20261229:085207.247 using configuration file: /work/zabbix_agentd.conf
+ 32627:20261229:085207.247 In zbx_load_modules()
+ 32627:20261229:085207.247 End of zbx_load_modules():SUCCEED
+ 32627:20261229:085207.247 In zbx_init_collector_data()
+ 32627:20261229:085207.248 In zbx_dshm_create() size:0
+ 32627:20261229:085207.248 End of zbx_dshm_create():SUCCEED shmid:-1
+ 32627:20261229:085207.248 End of zbx_init_collector_data()
+ 32627:20261229:085207.248 OpenSSL library (version OpenSSL 3.0.22 25 Aug 2026) initialized
+ 32627:20261229:085207.248 agent #0 started [main process]
+ 32630:20261229:085207.250 agent #2 started [active checks #1]
+ 32629:20261229:085207.250 agent #1 started [collector]
+ 32629:20261229:085207.250 In init_cpu_collector()
+ 32629:20261229:085207.250 End of init_cpu_collector():SUCCEED
+ 32629:20261229:085207.250 zbx_setproctitle() title:'collector [processing data]'
+ 32629:20261229:085207.250 In update_cpustats()
+ 32630:20261229:085207.250 In zbx_tls_init_child()
+ 32629:20261229:085207.251 End of update_cpustats()
+ 32629:20261229:085207.251 zbx_setproctitle() title:'collector [idle 1 sec]'
+ 32630:20261229:085207.252 zbx_tls_init_child() loaded PSK identity "live-agent-identity"
+ 32630:20261229:085207.252 zbx_tls_init_child() loaded PSK from file "/work/agent.psk"
+ 32630:20261229:085207.252 zbx_tls_init_child() PSK ciphersuites: TLS_CHACHA20_POLY1305_SHA256 TLS_AES_128_GCM_SHA256 ECDHE-PSK-AES128-CBC-SHA256 ECDHE-PSK-AES128-CBC-SHA PSK-AES128-GCM-SHA256 PSK-AES128-CCM8 PSK-AES128-CCM PSK-AES128-CBC-SHA256 PSK-AES128-CBC-SHA
+ 32630:20261229:085207.252 End of zbx_tls_init_child()
+ 32630:20261229:085207.252 In init_active_metrics()
+ 32630:20261229:085207.252 buffer: first allocation for 100 elements
+ 32630:20261229:085207.252 End of init_active_metrics()
+ 32630:20261229:085207.252 In send_buffer() host:'127.0.0.1' port:10051 entries:0/100
+ 32630:20261229:085207.252 In format_metric_results()
+ 32630:20261229:085207.252 format_metric_results() now:1798534327 lastsent:1798534327 now-lastsent:0 BufferSend:5; will not send now
+ 32630:20261229:085207.252 End of format_metric_results():FAIL
+ 32630:20261229:085207.252 End of send_buffer():SUCCEED
+ 32630:20261229:085207.252 zbx_setproctitle() title:'active checks #1 [getting list of active checks]'
+ 32630:20261229:085207.252 In refresh_active_checks() host:'127.0.0.1' port:10051
+ 32630:20261229:085207.252 In zbx_comms_exchange_with_redirect()
+ 32630:20261229:085207.252 In zbx_connect_to_server() [127.0.0.1]:10051 [timeout:3, connection timeout:3]
+ 32630:20261229:085207.252 zbx_is_ip4(): ip:'127.0.0.1' SUCCEED
+ 32630:20261229:085207.252 zbx_addrinfo_connect() address '127.0.0.1'
+ 32630:20261229:085207.253 zbx_is_ip4(): ip:'127.0.0.1' SUCCEED
+ 32630:20261229:085207.253 In zbx_tls_connect(): psk_identity:"live-agent-identity"
+ 32630:20261229:085207.253 zbx_psk_client_cb() requested PSK identity "live-agent-identity"
+ 32630:20261229:085207.255 End of zbx_tls_connect():SUCCEED (established TLSv1.3 TLS_CHACHA20_POLY1305_SHA256)
+ 32630:20261229:085207.255 End of zbx_connect_to_server():SUCCEED
+ 32630:20261229:085207.255 sending to [127.0.0.1]:10051: {"request":"active checks","host":"live-victim","host_metadata":"legitimate-agent","config_revision":0,"session":"51d9f08f7febc946f9f951f60154d396","version":"8.2.0alpha1","variant":1}
+ 32630:20261229:085207.263 received: {"response":"success","config_revision":2,"data":[{"key":"repro.metric[LIVE_ONLY_SECRET_9c0db35a4551]","itemid":72006,"delay":"1m","lastlogsize":0,"mtime":0,"timeout":"3s"}]}
+ 32630:20261229:085207.264 End of zbx_comms_exchange_with_redirect():SUCCEED
+ 32630:20261229:085207.264 In parse_list_of_checks()
+ 32630:20261229:085207.264 In add_check() key:'repro.metric[LIVE_ONLY_SECRET_9c0db35a4551]' refresh:1m lastlogsize:0 mtime:0 timeout:3
+ 32630:20261229:085207.264 End of add_check()
+ 32630:20261229:085207.264 End of parse_list_of_checks():SUCCEED
+ 32630:20261229:085207.264 In parse_list_of_commands()
+ 32630:20261229:085207.264 End of parse_list_of_commands():SUCCEED
+ 32630:20261229:085207.264 End of refresh_active_checks():SUCCEED
+ 32630:20261229:085207.264 zbx_setproctitle() title:'active checks #1 [processing active checks]'
+ 32630:20261229:085207.264 In process_active_checks() server:'127.0.0.1' port:10051
+ 32630:20261229:085207.264 In zbx_popen() command:'echo 1'
+ 32630:20261229:085207.265 End of zbx_popen():4
+ 32631:20261229:085207.266 zbx_popen(): executing script
+ 32630:20261229:085207.268 In zbx_waitpid()
+ 32630:20261229:085207.268 zbx_waitpid() exited, status:0
+ 32630:20261229:085207.268 End of zbx_waitpid():32631
+ 32630:20261229:085207.268 execute_str_local() command:'echo 1' len:1 cmd_result:'1'
+ 32630:20261229:085207.268 for key [repro.metric[LIVE_ONLY_SECRET_9c0db35a4551]] received value [1]
+ 32630:20261229:085207.268 In process_value() key:'live-victim:repro.metric[LIVE_ONLY_SECRET_9c0db35a4551]' lastlogsize:null value:'1'
+ 32630:20261229:085207.268 buffer: new element 0
+ 32630:20261229:085207.268 End of process_value():SUCCEED
+ 32630:20261229:085207.268 In need_meta_update() key:repro.metric[LIVE_ONLY_SECRET_9c0db35a4551]
+ 32630:20261229:085207.268 End of need_meta_update():FAIL
+ 32630:20261229:085207.268 In send_buffer() host:'127.0.0.1' port:10051 entries:1/100
+ 32630:20261229:085207.268 In format_metric_results()
+ 32630:20261229:085207.268 format_metric_results() now:1798534327 lastsent:1798534327 now-lastsent:0 BufferSend:5; will not send now
+ 32630:20261229:085207.268 End of format_metric_results():FAIL
+ 32630:20261229:085207.268 End of send_buffer():SUCCEED
+ 32630:20261229:085207.268 End of process_active_checks()
+ 32630:20261229:085207.268 In get_min_nextcheck()
+ 32630:20261229:085207.268 End of get_min_nextcheck():1798534386
+ 32630:20261229:085207.268 zbx_setproctitle() title:'active checks #1 [idle 1 sec]'
+ 32630:20261229:085207.930 zbx_setproctitle() title:'active checks #1 [idle 1 sec]'
+ 32627:20261229:085207.930 Got signal [signal:15(SIGTERM),sender_pid:32461,sender_uid:0,reason:0]. Exiting ...
+ 32627:20261229:085207.931 zbx_on_exit() called with ret:0
+ 32629:20261229:085207.931 zbx_setproctitle() title:'collector [processing data]'
+ 32629:20261229:085207.931 In update_cpustats()
+ 32629:20261229:085207.931 End of update_cpustats()
+ 32629:20261229:085207.934 zbx_setproctitle() title:'collector [idle 1 sec]'
+ 32627:20261229:085209.034 In zbx_dshm_destroy() shmid:-1
+ 32627:20261229:085209.034 End of zbx_dshm_destroy():SUCCEED
+ 32627:20261229:085209.034 In zbx_unload_modules()
+ 32627:20261229:085209.035 End of zbx_unload_modules()
+ 32627:20261229:085209.035 Zabbix Agent stopped. Zabbix 8.2.0alpha1 (revision {ZABBIX_REVISION}).
+ 32765:20261229:085244.207 Starting Zabbix Agent [live-victim]. Zabbix 8.2.0alpha1 (revision {ZABBIX_REVISION}).
+ 32765:20261229:085244.207 **** Enabled features ****
+ 32765:20261229:085244.207 IPv6 support:           NO
+ 32765:20261229:085244.207 TLS support:           YES
+ 32765:20261229:085244.207 **************************
+ 32765:20261229:085244.207 using configuration file: /work/zabbix_agentd.conf
+ 32765:20261229:085244.207 In zbx_load_modules()
+ 32765:20261229:085244.207 End of zbx_load_modules():SUCCEED
+ 32765:20261229:085244.207 In zbx_init_collector_data()
+ 32765:20261229:085244.207 In zbx_dshm_create() size:0
+ 32765:20261229:085244.207 End of zbx_dshm_create():SUCCEED shmid:-1
+ 32765:20261229:085244.207 End of zbx_init_collector_data()
+ 32765:20261229:085244.208 OpenSSL library (version OpenSSL 3.0.22 25 Aug 2026) initialized
+ 32765:20261229:085244.208 agent #0 started [main process]
+ 32767:20261229:085244.209 agent #1 started [collector]
+ 32767:20261229:085244.209 In init_cpu_collector()
+ 32767:20261229:085244.209 End of init_cpu_collector():SUCCEED
+ 32767:20261229:085244.209 zbx_setproctitle() title:'collector [processing data]'
+ 32767:20261229:085244.209 In update_cpustats()
+ 32768:20261229:085244.209 agent #2 started [active checks #1]
+ 32768:20261229:085244.209 In zbx_tls_init_child()
+ 32767:20261229:085244.209 End of update_cpustats()
+ 32767:20261229:085244.209 zbx_setproctitle() title:'collector [idle 1 sec]'
+ 32768:20261229:085244.211 zbx_tls_init_child() loaded PSK identity "live-agent-identity"
+ 32768:20261229:085244.211 zbx_tls_init_child() loaded PSK from file "/work/agent.psk"
+ 32768:20261229:085244.211 zbx_tls_init_child() PSK ciphersuites: TLS_CHACHA20_POLY1305_SHA256 TLS_AES_128_GCM_SHA256 ECDHE-PSK-AES128-CBC-SHA256 ECDHE-PSK-AES128-CBC-SHA PSK-AES128-GCM-SHA256 PSK-AES128-CCM8 PSK-AES128-CCM PSK-AES128-CBC-SHA256 PSK-AES128-CBC-SHA
+ 32768:20261229:085244.211 End of zbx_tls_init_child()
+ 32768:20261229:085244.211 In init_active_metrics()
+ 32768:20261229:085244.211 buffer: first allocation for 100 elements
+ 32768:20261229:085244.211 End of init_active_metrics()
+ 32768:20261229:085244.212 In send_buffer() host:'127.0.0.1' port:10051 entries:0/100
+ 32768:20261229:085244.212 In format_metric_results()
+ 32768:20261229:085244.212 format_metric_results() now:1798534364 lastsent:1798534364 now-lastsent:0 BufferSend:5; will not send now
+ 32768:20261229:085244.212 End of format_metric_results():FAIL
+ 32768:20261229:085244.212 End of send_buffer():SUCCEED
+ 32768:20261229:085244.212 zbx_setproctitle() title:'active checks #1 [getting list of active checks]'
+ 32768:20261229:085244.212 In refresh_active_checks() host:'127.0.0.1' port:10051
+ 32768:20261229:085244.212 In zbx_comms_exchange_with_redirect()
+ 32768:20261229:085244.212 In zbx_connect_to_server() [127.0.0.1]:10051 [timeout:3, connection timeout:3]
+ 32768:20261229:085244.212 zbx_is_ip4(): ip:'127.0.0.1' SUCCEED
+ 32768:20261229:085244.212 zbx_addrinfo_connect() address '127.0.0.1'
+ 32768:20261229:085244.212 zbx_is_ip4(): ip:'127.0.0.1' SUCCEED
+ 32768:20261229:085244.212 In zbx_tls_connect(): psk_identity:"live-agent-identity"
+ 32768:20261229:085244.212 zbx_psk_client_cb() requested PSK identity "live-agent-identity"
+ 32768:20261229:085244.214 End of zbx_tls_connect():SUCCEED (established TLSv1.3 TLS_CHACHA20_POLY1305_SHA256)
+ 32768:20261229:085244.214 End of zbx_connect_to_server():SUCCEED
+ 32768:20261229:085244.214 sending to [127.0.0.1]:10051: {"request":"active checks","host":"live-victim","host_metadata":"legitimate-agent","config_revision":0,"session":"45f452ff22df6dfd29822a2901b30301","version":"8.2.0alpha1","variant":1}
+ 32768:20261229:085244.222 received: {"response":"success","config_revision":2,"data":[{"key":"repro.metric[LIVE_ONLY_SECRET_9c0db35a4551]","itemid":72006,"delay":"1m","lastlogsize":0,"mtime":0,"timeout":"3s"}]}
+ 32768:20261229:085244.222 End of zbx_comms_exchange_with_redirect():SUCCEED
+ 32768:20261229:085244.222 In parse_list_of_checks()
+ 32768:20261229:085244.222 In add_check() key:'repro.metric[LIVE_ONLY_SECRET_9c0db35a4551]' refresh:1m lastlogsize:0 mtime:0 timeout:3
+ 32768:20261229:085244.222 End of add_check()
+ 32768:20261229:085244.222 End of parse_list_of_checks():SUCCEED
+ 32768:20261229:085244.222 In parse_list_of_commands()
+ 32768:20261229:085244.222 End of parse_list_of_commands():SUCCEED
+ 32768:20261229:085244.222 End of refresh_active_checks():SUCCEED
+ 32768:20261229:085244.222 zbx_setproctitle() title:'active checks #1 [processing active checks]'
+ 32768:20261229:085244.222 In process_active_checks() server:'127.0.0.1' port:10051
+ 32768:20261229:085244.222 In zbx_popen() command:'echo 1'
+ 32768:20261229:085244.223 End of zbx_popen():4
+ 32769:20261229:085244.223 zbx_popen(): executing script
+ 32768:20261229:085244.225 In zbx_waitpid()
+ 32768:20261229:085244.225 zbx_waitpid() exited, status:0
+ 32768:20261229:085244.225 End of zbx_waitpid():32769
+ 32768:20261229:085244.225 execute_str_local() command:'echo 1' len:1 cmd_result:'1'
+ 32768:20261229:085244.225 for key [repro.metric[LIVE_ONLY_SECRET_9c0db35a4551]] received value [1]
+ 32768:20261229:085244.225 In process_value() key:'live-victim:repro.metric[LIVE_ONLY_SECRET_9c0db35a4551]' lastlogsize:null value:'1'
+ 32768:20261229:085244.225 buffer: new element 0
+ 32768:20261229:085244.225 End of process_value():SUCCEED
+ 32768:20261229:085244.225 In need_meta_update() key:repro.metric[LIVE_ONLY_SECRET_9c0db35a4551]
+ 32768:20261229:085244.225 End of need_meta_update():FAIL
+ 32768:20261229:085244.225 In send_buffer() host:'127.0.0.1' port:10051 entries:1/100
+ 32768:20261229:085244.225 In format_metric_results()
+ 32768:20261229:085244.226 format_metric_results() now:1798534364 lastsent:1798534364 now-lastsent:0 BufferSend:5; will not send now
+ 32768:20261229:085244.226 End of format_metric_results():FAIL
+ 32768:20261229:085244.226 End of send_buffer():SUCCEED
+ 32768:20261229:085244.226 End of process_active_checks()
+ 32768:20261229:085244.226 In get_min_nextcheck()
+ 32768:20261229:085244.226 End of get_min_nextcheck():1798534386
+ 32768:20261229:085244.226 zbx_setproctitle() title:'active checks #1 [idle 1 sec]'
+ 32768:20261229:085244.885 zbx_setproctitle() title:'active checks #1 [idle 1 sec]'
+ 32767:20261229:085244.885 zbx_setproctitle() title:'collector [processing data]'
+ 32767:20261229:085244.885 In update_cpustats()
+ 32765:20261229:085244.885 Got signal [signal:15(SIGTERM),sender_pid:32461,sender_uid:0,reason:0]. Exiting ...
+ 32765:20261229:085244.885 zbx_on_exit() called with ret:0
+ 32767:20261229:085244.885 End of update_cpustats()
+ 32767:20261229:085244.885 zbx_setproctitle() title:'collector [idle 1 sec]'
+ 32765:20261229:085245.987 In zbx_dshm_destroy() shmid:-1
+ 32765:20261229:085245.987 End of zbx_dshm_destroy():SUCCEED
+ 32765:20261229:085245.987 In zbx_unload_modules()
+ 32765:20261229:085245.987 End of zbx_unload_modules()
+ 32765:20261229:085245.987 Zabbix Agent stopped. Zabbix 8.2.0alpha1 (revision {ZABBIX_REVISION}).
